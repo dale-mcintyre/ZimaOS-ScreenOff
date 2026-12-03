@@ -1,6 +1,6 @@
 # Auto-Blank Laptop Screen on ZimaOS (Wake on Keypress)
 
-When running **ZimaOS** on a repurposed laptop, leaving the lid open helps with airflow and cooling, while keeping the display powered on 24/7 wastes energy and causes screen burn-in.
+I'm a novice tinkering with an old laptop repurposed as a ZimaOS home server. I wanted to keep the lid open for better cooling without leaving the screen glowing 24/7, and after a bit of trial and error, put together these commands to turn the display off after 1 minute of inactivity and wake it back up as soon as you press any key.
 
 This guide configures the Linux console to automatically blank and power down the display after **1 minute** of inactivity and wake immediately when any key is pressed—without touching GRUB or risking `systemd` TTY lockups.
 
